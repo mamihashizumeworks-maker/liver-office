@@ -966,16 +966,19 @@ h1 {
         background: transparent;
         padding: 120px 20px 90px;
     }
-    .mv-text-content .black-bold {
+    .mv-text-content .White-bold {
         font-size: 50px;
     }
-    .mv-text-content .sub-thin {
+    .mv-text-content .White-sub-thin {
         font-size: 30px;
     }
     .mv-text-content .pink-bold {
         font-size: 55px;
     }
     .sub-copy{
+        font-size: 25px;
+    }
+    .White-sub-copy{
         font-size: 25px;
     }
 
