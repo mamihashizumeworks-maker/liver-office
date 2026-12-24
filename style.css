@@ -75,12 +75,25 @@ ul, li {
     letter-spacing: -0.02em;
     display: inline-block; /* 微調整しやすくするため */
 }
+.White-bold {
+    font-size: 20px;  /* 基準より大きく */
+    font-weight: 900; /* 最大の太さ */
+    letter-spacing: -0.02em;
+    display: inline-block;
+    color: #fff;
+}
 
 /* 補足部分（になるにあたって、こんな、はありませんか？） */
 .sub-thin {
     font-size: 17px;  /* メインより一回り小さく */
     font-weight: 500; /* 中程度の太さ */
     letter-spacing: 0.05em;
+}
+.White-sub-thin {
+    font-size: 17px;  /* メインより一回り小さく */
+    font-weight: 500; /* 中程度の太さ */
+    letter-spacing: 0.05em;
+    color: #fff;
 }
 
 /* 最重要部分（不安） */
